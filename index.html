@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HEELO WORLD</title>
+</html>
+<body>
+    <p id="demo"></p>
+    <script>
+        var marks=10;
+        var person={
+            name:"John",
+            age:30,
+            city:"New York"
+        };
+        document.write("the name is" + person.name);
+        document.write("<br> the age is" + person.age);
+        document.write("<br> the city is" + person.city);
+
+        car={
+            brand:"Ford",
+            model:"Mustang",
+            year:1969
+        };
+
+        var number=-3;
+
+        document.write("<br> the brand is" + car.brand);
+        document.write("<br> the model is" + car.model);
+        document.write("<br> the year is" + car.year);
+
+        document.write("<br> the absolute value is" + Math.abs(number));
+        document.write("<br> the cos angle is" + Math.acos(-1));
+        document.write("<br> the sin angle is" + Math.asin(-1));
+        document.write("<br> the sin angle is" + Math.sin(-1));
+        document.write("<br> the tan angle is" + Math.tan(-1));
+        document.write("<br> the tan angle is" + Math.atan(-1));
+
+        function findmax(){
+            var i;
+            var max=0;
+            for(i=0;i<arguments.length;i++){
+                if(arguments[i]>max){
+                    max=arguments[i];
+                }
+            }
+            return max;
+        }
+        document.write("<br> the maximum value is" + findmax(1,2,3,4,5,6,7,8,9,10));
+       
+    </script>
+</body>
+</html>
